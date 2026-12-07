@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":1.05,"west":-79,"north":1.06,"east":-78.99},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8432179717",1.05741,-78.99266,"","amenity/charging_station"],["way/1479340719",1.05747,-78.99264,"E/S MIBAC","amenity/fuel"]]}

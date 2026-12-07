@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":0.6,"west":-77.76,"north":0.61,"east":-77.75},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5382852973",0.6003,-77.75139,"","amenity/police"],["way/558238093",0.60076,-77.7508,"Centro de Salud","amenity/hospital"]]}
